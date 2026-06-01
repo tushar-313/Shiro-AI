@@ -111,7 +111,7 @@ function App() {
         {messages.length === 0 ? (
           <div className="empty-state">
             <h1 className="greeting">Hello</h1>
-            <p className="greeting-sub">How can I help you today?</p>
+            <p className="greeting-sub">How can I help you?</p>
           </div>
         ) : (
           <div className="message-list">
