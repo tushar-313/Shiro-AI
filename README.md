@@ -5,7 +5,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-v18%2B-339933?style=flat-square&logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-Vite-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Groq](https://img.shields.io/badge/AI-Groq%20LPU-F55036?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+
 
 ---
 
